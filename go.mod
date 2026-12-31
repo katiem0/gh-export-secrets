@@ -1,6 +1,6 @@
 module github.com/katiem0/gh-export-secrets
 
-go 1.23.0
+go 1.25.0
 
 require github.com/cli/go-gh/v2 v2.12.1
 
@@ -24,6 +24,6 @@ require (
 	go.uber.org/zap v1.27.0
 	golang.org/x/sys v0.32.0 // indirect
 	golang.org/x/term v0.31.0 // indirect
-	golang.org/x/text v0.24.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
